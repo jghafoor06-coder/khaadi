@@ -124,11 +124,11 @@ const Navbar: React.FC = () => {
                         <span>Women</span>
                         <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-current transition-all duration-300 group-hover:w-full"></span>
                     </div>
-                    <Link to="/products" className="h-full flex items-center py-4 relative group" onMouseEnter={() => setActiveMenu(null)}>
+                    <Link to="/products" className="h-full flex items-center py-4 relative group whitespace-nowrap" onMouseEnter={() => setActiveMenu(null)}>
                         <span>New Arrivals</span>
                         <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-current transition-all duration-300 group-hover:w-full"></span>
                     </Link>
-                    <Link to="/products" className="h-full flex items-center py-4 relative group" onMouseEnter={() => setActiveMenu(null)}>
+                    <Link to="/products" className="h-full flex items-center py-4 relative group whitespace-nowrap" onMouseEnter={() => setActiveMenu(null)}>
                         <span>Collections</span>
                         <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-current transition-all duration-300 group-hover:w-full"></span>
                     </Link>
