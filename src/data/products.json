@@ -1,0 +1,800 @@
+[
+{
+"id":"1",
+"name":"Men's Tailored Shirts",
+"price":288,
+"category":"shirts",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1596755094514-f87e32f85e2c?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1596755094514-f87e32f85e2c?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Premium quality minimal shirts designed with precision and elevated materials. Built for everyday luxury wear.",
+"sizes":["XS","S","M","L","XL"],
+"isNew":true,
+"collection":"Autumn/Winter"
+},
+
+{
+"id":"2",
+"name":"Classic Linen Shirt",
+"price":240,
+"category":"shirts",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Lightweight linen shirt with breathable comfort and timeless styling.",
+"sizes":["S","M","L","XL"],
+"isNew":false,
+"collection":"Spring/Summer"
+},
+
+{
+"id":"3",
+"name":"Slim Fit Denim Shirt",
+"price":260,
+"category":"shirts",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Refined slim fit denim shirt with durable stitching and modern style.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Autumn/Winter"
+},
+
+{
+"id":"4",
+"name":"Premium Cotton T-Shirt",
+"price":120,
+"category":"tshirts",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Soft cotton t-shirt crafted for everyday comfort with a premium feel.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Summer"
+},
+
+{
+"id":"5",
+"name":"Minimal Graphic Tee",
+"price":135,
+"category":"tshirts",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1503341733017-1901578f9f1e?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1503341733017-1901578f9f1e?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Minimal graphic tee designed for modern streetwear style.",
+"sizes":["S","M","L","XL"],
+"isNew":false,
+"collection":"Summer"
+},
+
+{
+"id":"6",
+"name":"Men's Street Hoodie",
+"price":310,
+"category":"hoodies",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Warm fleece hoodie with modern streetwear aesthetic.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"7",
+"name":"Luxury Wool Coat",
+"price":520,
+"category":"jackets",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1520975922203-b4a7cdbb78f8?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1520975922203-b4a7cdbb78f8?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Premium wool coat crafted for elegance and warmth.",
+"sizes":["M","L","XL"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"8",
+"name":"Women's Silk Blouse",
+"price":300,
+"category":"shirts",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Elegant silk blouse with a smooth luxurious finish.",
+"sizes":["XS","S","M","L"],
+"isNew":true,
+"collection":"Spring"
+},
+
+{
+"id":"9",
+"name":"Women's Casual Shirt",
+"price":220,
+"category":"shirts",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1521577352947-9bb58764b69a?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1521577352947-9bb58764b69a?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Relaxed casual shirt perfect for everyday wear.",
+"sizes":["S","M","L"],
+"isNew":false,
+"collection":"Spring"
+},
+
+{
+"id":"10",
+"name":"Women's Oversized Hoodie",
+"price":290,
+"category":"hoodies",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1520975661595-6453be3f7070?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1520975661595-6453be3f7070?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Comfortable oversized hoodie designed for cozy street style.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"11",
+"name":"Women's Cotton T-Shirt",
+"price":115,
+"category":"tshirts",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Soft cotton t-shirt designed for casual comfort.",
+"sizes":["XS","S","M","L"],
+"isNew":false,
+"collection":"Summer"
+},
+
+{
+"id":"12",
+"name":"Women's Elegant Coat",
+"price":480,
+"category":"jackets",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Sophisticated coat tailored for a modern luxurious look.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"13",
+"name":"Men's Formal Blazer",
+"price":450,
+"category":"jackets",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Structured formal blazer crafted for refined occasions.",
+"sizes":["M","L","XL"],
+"isNew":true,
+"collection":"Autumn"
+},
+
+{
+"id":"14",
+"name":"Men's Casual Joggers",
+"price":180,
+"category":"pants",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Comfortable joggers designed for casual daily wear.",
+"sizes":["S","M","L","XL"],
+"isNew":false,
+"collection":"Spring"
+},
+
+{
+"id":"15",
+"name":"Men's Slim Chinos",
+"price":210,
+"category":"pants",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Minimal slim chinos perfect for smart casual outfits.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Summer"
+},
+
+{
+"id":"16",
+"name":"Women's Elegant Dress",
+"price":350,
+"category":"dresses",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Elegant modern dress crafted for special occasions.",
+"sizes":["XS","S","M","L"],
+"isNew":true,
+"collection":"Spring"
+},
+
+{
+"id":"17",
+"name":"Women's Summer Dress",
+"price":260,
+"category":"dresses",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1495121605193-b116b5b09a7e?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1495121605193-b116b5b09a7e?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Lightweight breathable dress perfect for warm weather.",
+"sizes":["XS","S","M","L"],
+"isNew":false,
+"collection":"Summer"
+},
+
+{
+"id":"18",
+"name":"Women's Denim Jacket",
+"price":320,
+"category":"jackets",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Classic denim jacket for timeless casual styling.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Autumn"
+},
+
+{
+"id":"19",
+"name":"Men's Leather Jacket",
+"price":620,
+"category":"jackets",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Premium leather jacket with modern biker style.",
+"sizes":["M","L","XL"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"20",
+"name":"Men's Basic Tee",
+"price":95,
+"category":"tshirts",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1583743814966-8936f37f4678?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1583743814966-8936f37f4678?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Essential everyday t-shirt with minimal design.",
+"sizes":["S","M","L","XL"],
+"isNew":false,
+"collection":"All Season"
+},
+
+{
+"id":"21",
+"name":"Women's Relaxed Pants",
+"price":200,
+"category":"pants",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Relaxed pants combining comfort and elegance.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Spring"
+},
+
+{
+"id":"22",
+"name":"Women's Knit Sweater",
+"price":260,
+"category":"sweaters",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1542060748-10c28b62716c?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1542060748-10c28b62716c?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Warm knit sweater designed for cozy winter fashion.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"23",
+"name":"Men's Knit Sweater",
+"price":270,
+"category":"sweaters",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1516822003754-cca485356ecb?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1516822003754-cca485356ecb?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Classic knit sweater made for winter layering.",
+"sizes":["M","L","XL"],
+"isNew":false,
+"collection":"Winter"
+},
+
+{
+"id":"24",
+"name":"Men's Cargo Pants",
+"price":230,
+"category":"pants",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1506629905607-92b1d7a0d4c3?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1506629905607-92b1d7a0d4c3?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Functional cargo pants with modern utility design.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Autumn"
+},
+
+{
+"id":"25",
+"name":"Women's Formal Blazer",
+"price":410,
+"category":"jackets",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1520975698519-59c33fdb6d7b?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1520975698519-59c33fdb6d7b?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Structured blazer designed for professional elegance.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Autumn"
+},
+
+{
+"id":"26",
+"name":"Women's Hoodie",
+"price":280,
+"category":"hoodies",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Soft hoodie perfect for casual everyday outfits.",
+"sizes":["S","M","L","XL"],
+"isNew":false,
+"collection":"Winter"
+},
+
+{
+"id":"27",
+"name":"Men's Sport Hoodie",
+"price":300,
+"category":"hoodies",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Athletic hoodie built for comfort and performance.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"28",
+"name":"Women's Graphic Tee",
+"price":130,
+"category":"tshirts",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1520974735194-3f33c3f9f1b3?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1520974735194-3f33c3f9f1b3?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Trendy graphic t-shirt for modern casual outfits.",
+"sizes":["XS","S","M","L"],
+"isNew":true,
+"collection":"Summer"
+},
+
+{
+"id":"29",
+"name":"Men's Polo Shirt",
+"price":210,
+"category":"shirts",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Smart casual polo shirt made with breathable cotton.",
+"sizes":["S","M","L","XL"],
+"isNew":false,
+"collection":"Summer"
+},
+
+{
+"id":"30",
+"name":"Women's Luxury Coat",
+"price":540,
+"category":"jackets",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1520975669600-26c1a5d3a74d?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1520975669600-26c1a5d3a74d?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Luxury winter coat designed with premium materials and elegance.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Winter"
+},
+{
+"id":"31",
+"name":"Men's Oversized T-Shirt",
+"price":140,
+"category":"tshirts",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1583743814966-8936f37f4678?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1583743814966-8936f37f4678?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Relaxed oversized t-shirt crafted with soft cotton for everyday street style.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Summer"
+},
+
+{
+"id":"32",
+"name":"Women's Ribbed T-Shirt",
+"price":125,
+"category":"tshirts",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1520974735194-3f33c3f9f1b3?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1520974735194-3f33c3f9f1b3?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Soft ribbed fabric t-shirt designed for comfortable casual wear.",
+"sizes":["XS","S","M","L"],
+"isNew":false,
+"collection":"Summer"
+},
+
+{
+"id":"33",
+"name":"Men's Zip Hoodie",
+"price":320,
+"category":"hoodies",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Warm zip-up hoodie perfect for layering in colder weather.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"34",
+"name":"Women's Fleece Hoodie",
+"price":295,
+"category":"hoodies",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Ultra soft fleece hoodie designed for comfort and style.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"35",
+"name":"Men's Slim Fit Jeans",
+"price":260,
+"category":"pants",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Modern slim fit jeans with durable denim construction.",
+"sizes":["S","M","L","XL"],
+"isNew":false,
+"collection":"Autumn"
+},
+
+{
+"id":"36",
+"name":"Women's High Waist Jeans",
+"price":275,
+"category":"pants",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"High waist jeans offering a flattering modern silhouette.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Autumn"
+},
+
+{
+"id":"37",
+"name":"Men's Wool Sweater",
+"price":290,
+"category":"sweaters",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1516822003754-cca485356ecb?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1516822003754-cca485356ecb?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Classic wool sweater designed for warmth and elegance.",
+"sizes":["M","L","XL"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"38",
+"name":"Women's Knit Cardigan",
+"price":250,
+"category":"sweaters",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1542060748-10c28b62716c?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1542060748-10c28b62716c?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Soft knit cardigan perfect for layering in cooler seasons.",
+"sizes":["S","M","L"],
+"isNew":false,
+"collection":"Winter"
+},
+
+{
+"id":"39",
+"name":"Men's Bomber Jacket",
+"price":390,
+"category":"jackets",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Stylish bomber jacket with modern urban aesthetics.",
+"sizes":["M","L","XL"],
+"isNew":true,
+"collection":"Autumn"
+},
+
+{
+"id":"40",
+"name":"Women's Trench Coat",
+"price":520,
+"category":"jackets",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Elegant trench coat crafted for timeless sophistication.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Autumn"
+},
+
+{
+"id":"41",
+"name":"Men's Casual Shorts",
+"price":150,
+"category":"pants",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1506629905607-92b1d7a0d4c3?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1506629905607-92b1d7a0d4c3?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Lightweight casual shorts perfect for summer days.",
+"sizes":["S","M","L","XL"],
+"isNew":false,
+"collection":"Summer"
+},
+
+{
+"id":"42",
+"name":"Women's Summer Skirt",
+"price":180,
+"category":"dresses",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1495121605193-b116b5b09a7e?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1495121605193-b116b5b09a7e?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Flowy summer skirt designed for light and airy comfort.",
+"sizes":["XS","S","M","L"],
+"isNew":true,
+"collection":"Summer"
+},
+
+{
+"id":"43",
+"name":"Men's Polo T-Shirt",
+"price":200,
+"category":"tshirts",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1589310243389-96a5483213a8?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Smart casual polo shirt crafted from breathable cotton.",
+"sizes":["S","M","L","XL"],
+"isNew":false,
+"collection":"Summer"
+},
+
+{
+"id":"44",
+"name":"Women's Basic Tee",
+"price":105,
+"category":"tshirts",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Minimal basic tee designed for everyday comfort.",
+"sizes":["XS","S","M","L"],
+"isNew":false,
+"collection":"All Season"
+},
+
+{
+"id":"45",
+"name":"Men's Athletic Joggers",
+"price":210,
+"category":"pants",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Sporty joggers designed for active lifestyles.",
+"sizes":["S","M","L","XL"],
+"isNew":true,
+"collection":"Spring"
+},
+
+{
+"id":"46",
+"name":"Women's Yoga Pants",
+"price":195,
+"category":"pants",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Stretchable yoga pants designed for flexibility and comfort.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Spring"
+},
+
+{
+"id":"47",
+"name":"Men's Streetwear Jacket",
+"price":430,
+"category":"jackets",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Urban streetwear jacket with premium fabric construction.",
+"sizes":["M","L","XL"],
+"isNew":true,
+"collection":"Winter"
+},
+
+{
+"id":"48",
+"name":"Women's Floral Dress",
+"price":330,
+"category":"dresses",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Elegant floral dress perfect for spring occasions.",
+"sizes":["XS","S","M","L"],
+"isNew":true,
+"collection":"Spring"
+},
+
+{
+"id":"49",
+"name":"Men's Cotton Sweater",
+"price":255,
+"category":"sweaters",
+"gender":"men",
+"images":[
+"https://images.unsplash.com/photo-1516822003754-cca485356ecb?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1516822003754-cca485356ecb?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Comfortable cotton sweater designed for everyday layering.",
+"sizes":["M","L","XL"],
+"isNew":false,
+"collection":"Autumn"
+},
+
+{
+"id":"50",
+"name":"Women's Premium Sweater",
+"price":275,
+"category":"sweaters",
+"gender":"women",
+"images":[
+"https://images.unsplash.com/photo-1542060748-10c28b62716c?auto=format&fit=crop&w=800&q=80",
+"https://images.unsplash.com/photo-1542060748-10c28b62716c?auto=format&fit=crop&w=800&q=80&flip=h"
+],
+"description":"Premium knit sweater combining elegance and warmth.",
+"sizes":["S","M","L"],
+"isNew":true,
+"collection":"Winter"
+}
+]
